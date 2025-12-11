@@ -1,0 +1,4 @@
+# command-line-arguments
+./main.go:9:1: syntax error: unexpected keyword func, expected field name or embedded type
+./main.go:11:5: syntax error: non-declaration statement outside function body
+

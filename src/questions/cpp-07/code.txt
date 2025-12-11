@@ -1,0 +1,6 @@
+#include <iostream>
+
+int main() {
+    int value = "hello";
+    std::cout << value << std::endl;
+}

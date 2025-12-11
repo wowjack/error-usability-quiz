@@ -1,0 +1,8 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:4:5:[m [01;31merror: [m‘[01mvar[m’ was not declared in this scope
+    4 |     [01;31mvar[m x = 22;
+      |     [01;31m^~~[m
+[01mmain.cpp:5:18:[m [01;31merror: [m‘[01mx[m’ was not declared in this scope
+    5 |     std::cout << [01;31mx[m << std::endl;
+      |                  [01;31m^[m
+

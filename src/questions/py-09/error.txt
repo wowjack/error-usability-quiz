@@ -1,0 +1,5 @@
+  File [35m"/home/jack/repos/test/py-test/main.py"[0m, line [35m3[0m
+    if x > 0 &[1;31m&[0m y > 0:
+              [1;31m^[0m
+[1;35mSyntaxError[0m: [35minvalid syntax[0m
+

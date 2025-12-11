@@ -1,0 +1,11 @@
+[01mmain.cpp:4:18:[m [01;35mwarning: [mmissing terminating " character
+    4 |     std::cout << [01;35m"[mhello << std::endl;
+      |                  [01;35m^[m
+[01mmain.cpp:4:18:[m [01;31merror: [mmissing terminating " character
+    4 |     std::cout << [01;31m"hello << std::endl;[m
+      |                  [01;31m^~~~~~~~~~~~~~~~~~~~[m
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:5:1:[m [01;31merror: [mexpected primary-expression before ‘[01m}[m’ token
+    5 | [01;31m}[m
+      | [01;31m^[m
+

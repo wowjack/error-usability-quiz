@@ -1,0 +1,5 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:7:13:[m [01;31merror: [mexpected primary-expression before ‘[01m=[m’ token
+    7 |     if (x ==[01;31m=[m y) {
+      |             [01;31m^[m
+

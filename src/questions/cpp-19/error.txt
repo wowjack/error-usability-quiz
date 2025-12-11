@@ -1,0 +1,6 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:7:8:[m [01;31merror: [mexpected ‘[01m([m’ before ‘[01mx[m’
+    7 |     if [01;31mx[m = y {
+      |        [01;31m^[m
+      |        [32m([m
+

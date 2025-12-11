@@ -1,0 +1,7 @@
+{
+  "id": "rust-02",
+  "language": "rust",
+  "title": "Incorrect function keyword",
+  "difficulty": "medium",
+  "description": "function definition token should be fn"
+}

@@ -1,0 +1,5 @@
+#include <iostream>
+
+def main() {
+    std::cout << "hello" << std::endl;
+}

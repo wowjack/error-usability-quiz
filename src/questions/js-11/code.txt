@@ -1,0 +1,5 @@
+functon greetUser(name) {
+    return "Welcome, " + name;
+}
+
+console.log(greetUser("Bob"));

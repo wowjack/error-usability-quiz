@@ -1,0 +1,4 @@
+x = 10
+y = 20
+total = (15 + (x + y)) / (x - y))
+print(total)

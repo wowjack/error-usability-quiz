@@ -1,0 +1,9 @@
+fn main() {
+    let x = 5;
+    let y = 10;
+    let z = 8;
+
+    if x > y and y > z {
+        println!("x > y > z");
+    }
+}

@@ -1,0 +1,4 @@
+# command-line-arguments
+./main.go:6:46: syntax error: unexpected newline in composite literal; possibly missing comma or }
+./main.go:7:25: syntax error: unexpected ] at end of statement
+

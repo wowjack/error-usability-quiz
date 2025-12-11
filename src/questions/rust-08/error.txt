@@ -1,0 +1,9 @@
+[1m[32m   Compiling[0m rust-test v0.1.0 (/home/jack/repos/test/rust-test)
+[0m[1m[38;5;9merror[0m[0m[1m: expected one of `)`, `,`, `@`, `if`, or `|`, found `=`[0m
+[0m [0m[0m[1m[38;5;12m--> [0m[0msrc/main.rs:2:11[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m2[0m[0m [0m[0m[1m[38;5;12m|[0m[0m [0m[0m    for( i=0; i<10; i++ ) {[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m           [0m[0m[1m[38;5;9m^[0m[0m [0m[0m[1m[38;5;9mexpected one of `)`, `,`, `@`, `if`, or `|`[0m
+
+[1m[31merror[0m[1m:[0m could not compile `rust-test` (bin "rust-test") due to 1 previous error
+

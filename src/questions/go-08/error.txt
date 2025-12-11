@@ -1,0 +1,4 @@
+# command-line-arguments
+./main.go:6:31: newline in string
+./main.go:6:31: syntax error: unexpected newline in argument list; possibly missing comma or )
+

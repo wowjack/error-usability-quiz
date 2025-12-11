@@ -1,0 +1,4 @@
+# command-line-arguments
+./main.go:9:7: syntax error: unexpected name elif at end of statement
+./main.go:11:7: syntax error: unexpected keyword else after top level declaration
+

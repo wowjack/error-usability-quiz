@@ -1,0 +1,7 @@
+{
+  "id": "rust-05",
+  "language": "rust",
+  "title": "Incorrect type annotation",
+  "difficulty": "medium",
+  "description": "variable type annotation should be &str or removed."
+}

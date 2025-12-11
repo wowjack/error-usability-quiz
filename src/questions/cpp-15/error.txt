@@ -1,0 +1,8 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:9:7:[m [01;31merror: [m‘[01melif[m’ was not declared in this scope
+    9 |     } [01;31melif[m (y > x) {
+      |       [01;31m^~~~[m
+[01mmain.cpp:11:7:[m [01;31merror: [m‘[01melse[m’ without a previous ‘[01mif[m’
+   11 |     } [01;31melse[m {
+      |       [01;31m^~~~[m
+

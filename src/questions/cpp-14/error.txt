@@ -1,0 +1,5 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:4:36:[m [01;31merror: [mexpected ‘[01m,[m’ or ‘[01m;[m’ before ‘[01m)[m’ token
+    4 |     int result = ((5 + 2) * 20) / 3[01;31m)[m;
+      |                                    [01;31m^[m
+

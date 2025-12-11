@@ -1,0 +1,6 @@
+let age = 20;
+if (age >= 18) then {
+    console.log("Adult");
+} else {
+    console.log("Minor");
+}

@@ -1,0 +1,11 @@
+package main
+
+import "fmt"
+
+int func square(n int) {
+    return n * n
+};
+
+func main() {
+    fmt.Println(square(5))
+}

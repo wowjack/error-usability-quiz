@@ -1,0 +1,5 @@
+person = {
+    "name": "Bob",
+    "age": 30
+}}
+print(person["name"])

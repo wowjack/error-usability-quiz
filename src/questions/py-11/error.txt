@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File [35m"/home/jack/repos/test/py-test/main.py"[0m, line [35m4[0m, in [35m<module>[0m
+    area = [1;31mcalulate_rectangle_area[0m(5, 10)
+           [1;31m^^^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mNameError[0m: [35mname 'calulate_rectangle_area' is not defined. Did you mean: 'calculate_rectangle_area'?[0m
+

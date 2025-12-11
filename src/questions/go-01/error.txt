@@ -1,0 +1,4 @@
+# command-line-arguments
+./main.go:8:6: syntax error: unexpected name main, expected (
+./main.go:9:31: syntax error: unexpected ) at end of statement
+

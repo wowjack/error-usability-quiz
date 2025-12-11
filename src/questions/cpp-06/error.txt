@@ -1,0 +1,26 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m add[m(int, int)[m’:
+[01mmain.cpp:4:17:[m [01;31merror: [mexpected ‘[01m;[m’ before ‘[01mint[m’
+    4 |     return a + b
+      |                 [01;31m^[m
+      |                 [32m;[m
+    5 | 
+    6 | [32mint[m main() {
+      | [32m~~~[m              
+[01mmain.cpp:6:9:[m [01;35mwarning: [mempty parentheses were disambiguated as a function declaration [[01;35m]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/C_002b_002b-Dialect-Options.html#index-Wno-vexing-parse-Wvexing-parse]8;;[m]
+    6 | int main[01;35m()[m {
+      |         [01;35m^~[m
+[01mmain.cpp:6:9:[m [01;36mnote: [mremove parentheses to default-initialize a variable
+    6 | int main[01;36m()[m {
+      |         [01;36m^~[m
+      |         [31m--[m
+[01mmain.cpp:6:9:[m [01;36mnote: [mor replace parentheses with braces to value-initialize a variable
+[01mmain.cpp:6:12:[m [01;31merror: [ma function-definition is not allowed here before ‘[01m{[m’ token
+    6 | int main() [01;31m{[m
+      |            [01;31m^[m
+[01mmain.cpp:8:2:[m [01;31merror: [mexpected ‘[01m}[m’ at end of input
+    8 | }
+      |  [01;31m^[m
+[01mmain.cpp:3:23:[m [01;36mnote: [mto match this ‘[01m{[m’
+    3 | int add(int a, int b) [01;36m{[m
+      |                       [01;36m^[m
+

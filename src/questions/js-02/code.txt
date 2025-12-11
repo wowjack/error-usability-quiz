@@ -1,0 +1,6 @@
+const person = {
+    name "Alice",
+    age: 25,
+    city: "NYC"
+};
+console.log(person.name);

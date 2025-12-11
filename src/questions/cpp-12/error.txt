@@ -1,0 +1,8 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:4:38:[m [01;31merror: [mexpected ‘[01m;[m’ before ‘[01m}[m’ token
+    4 |     std::cout << (2 + 2) << std::endl
+      |                                      [01;31m^[m
+      |                                      [32m;[m
+    5 | [32m}[m
+      | [32m~[m                                     
+

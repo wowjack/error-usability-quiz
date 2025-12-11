@@ -1,0 +1,5 @@
+temperature = 75
+if temperature = 70:
+    print("Perfect temperature")
+else:
+    print("Adjust temperature")

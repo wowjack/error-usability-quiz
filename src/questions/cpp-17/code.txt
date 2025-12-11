@@ -1,0 +1,10 @@
+#include <iostream>
+
+int main() {
+    int x = 5;
+    int y = 10;
+
+    if (x === y) {
+        std::cout << "x > y" << std::endl;
+    }
+}

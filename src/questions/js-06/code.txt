@@ -1,0 +1,2 @@
+const colors = ["red", "green", "blue"];
+console.log(colors.0);

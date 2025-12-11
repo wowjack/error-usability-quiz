@@ -1,0 +1,37 @@
+[1m[32m   Compiling[0m rust-test v0.1.0 (/home/jack/repos/test/rust-test)
+[0m[1m[38;5;9merror[0m[0m[1m: return types are denoted using `->`[0m
+[0m [0m[0m[1m[38;5;12m--> [0m[0msrc/main.rs:1:10[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m1[0m[0m [0m[0m[1m[38;5;12m|[0m[0m [0m[0mfn main():[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m          [0m[0m[1m[38;5;9m^[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;14mhelp[0m[0m: use `->` instead[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m1[0m[0m [0m[0m[38;5;9m- [0m[0mfn main()[0m[0m[38;5;9m:[0m
+[0m[1m[38;5;12m2[0m[0m [0m[0m[38;5;9m-     [0m[0mprintln!("hello");[0m
+[0m[1m[38;5;12m1[0m[0m [0m[0m[38;5;10m+ [0m[0mfn main()[0m[0m[38;5;10m -> [0m[0mprintln!("hello");[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+
+[0m[1m[38;5;9merror[0m[0m[1m: expected type, found `{`[0m
+[0m [0m[0m[1m[38;5;12m--> [0m[0msrc/main.rs:2:5[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m2[0m[0m [0m[0m[1m[38;5;12m|[0m[0m [0m[0m    println!("hello");[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m     [0m[0m[1m[38;5;9m^^^^^^^^^^^^^^^^^[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m     [0m[0m[1m[38;5;9m|[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m     [0m[0m[1m[38;5;9mexpected type[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m     [0m[0m[1m[38;5;9min this macro invocation[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m     [0m[0m[1m[38;5;9mthis macro call doesn't expand to a type[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m  [0m[0m[1m[38;5;12m= [0m[0m[1mnote[0m[0m: this error originates in the macro `println` (in Nightly builds, run with -Z macro-backtrace for more info)[0m
+
+[0m[1m[38;5;9merror[0m[0m[1m: free function without a body[0m
+[0m [0m[0m[1m[38;5;12m--> [0m[0msrc/main.rs:1:1[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m1[0m[0m [0m[0m[1m[38;5;12m|[0m[0m [0m[0m[1m[38;5;9m/[0m[0m [0m[0mfn main():[0m
+[0m[1m[38;5;12m2[0m[0m [0m[0m[1m[38;5;12m|[0m[0m [0m[0m[1m[38;5;9m|[0m[0m [0m[0m    println!("hello");[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m [0m[0m[1m[38;5;9m|[0m[0m                      [0m[0m[1m[38;5;9m^[0m[0m [0m[0m[1m[38;5;12mhelp: provide a definition for the function: `{ <body> }`[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m [0m[0m[1m[38;5;9m|______________________|[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+
+[1m[31merror[0m[1m:[0m could not compile `rust-test` (bin "rust-test") due to 3 previous errors
+

@@ -1,0 +1,5 @@
+  File [35m"/home/jack/repos/test/py-test/main.py"[0m, line [35m1[0m
+    print([1;31m"[0mHello, World)
+          [1;31m^[0m
+[1;35mSyntaxError[0m: [35munterminated string literal (detected at line 1)[0m
+

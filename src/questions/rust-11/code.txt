@@ -1,0 +1,7 @@
+i32 fn add(a: i32, b: i32) {
+    a + b
+}
+
+fn main() {
+    println!("2 + 2 is {}", add(2, 2))
+}

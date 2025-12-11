@@ -1,0 +1,4 @@
+[01mmain.cpp:3:1:[m [01;31merror: [m‘[01mfn[m’ does not name a type
+    3 | [01;31mfn[m main() {
+      | [01;31m^~[m
+

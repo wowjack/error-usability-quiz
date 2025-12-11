@@ -1,0 +1,4 @@
+fn main() {
+    let result = ((5 + 2) * 20) / 3);
+    println!("The result is {result}");
+}

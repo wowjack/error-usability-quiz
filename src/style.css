@@ -1,0 +1,193 @@
+/* General hidden class */
+.hidden {
+  display: none !important;
+}
+
+/* Success message overlay */
+#success-message {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+}
+
+.success-content {
+  background: white;
+  padding: 40px 60px;
+  border-radius: 12px;
+  text-align: center;
+  animation: successPop 0.3s ease-out;
+}
+
+.checkmark {
+  font-size: 64px;
+  color: #28a745;
+  animation: checkmarkPop 0.5s ease-out;
+}
+
+.success-content p {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: 500;
+  color: #333;
+}
+
+@keyframes successPop {
+  0% {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes checkmarkPop {
+  0% {
+    transform: scale(0);
+  }
+  50% {
+    transform: scale(1.2);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+/* CodeMirror styling adjustments for Bootstrap cards */
+#editor-container .cm-editor {
+  height: 400px;
+}
+
+#error-container {
+  background-color: #1e1e1e;
+  color: #d4d4d4;
+  padding: 15px;
+  font-family: 'Courier New', Consolas, Monaco, monospace;
+  font-size: 13px;
+  border-radius: 4px;
+  overflow: auto;
+  white-space: pre;
+  line-height: 1.5;
+  height: 400px;
+}
+
+/* Ensure cards have equal height */
+.quiz-layout .card {
+  height: 100%;
+}
+
+#likert-form {
+  font-size: 1.5vi;
+}
+
+.init-survey-container {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.language-options {
+  padding-right: 5em !important;
+}
+
+/* Initial Survey Section Styles (non-modal) */
+#initial-survey-section {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Language familiarity form */
+.language-row {
+  display: flex;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.language-row:last-child {
+  border-bottom: none;
+}
+
+.language-name {
+  flex: 0 0 150px;
+  font-weight: 500;
+  font-size: 1.3em;
+}
+
+.language-options {
+  flex: 1;
+  display: flex;
+  gap: 0.5rem;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.language-options .form-check {
+  margin: 0;
+}
+
+.language-options .form-check-input {
+  cursor: pointer;
+}
+
+.familiarity-labels {
+  display: flex;
+  justify-content: space-between;
+  padding: 0 0 0.5rem 150px;
+  font-size: 0.75rem;
+  color: #6c757d;
+}
+
+/* Multi-question Likert Styles */
+.likert-question {
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.likert-question:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.likert-question h4 {
+  font-size: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.likert-scale {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.likert-scale .btn-group {
+  flex-shrink: 0;
+}
+
+.likert-btn.selected,
+.familiarity-btn.selected {
+  background-color: #0d6efd;
+  color: white;
+  border-color: #0d6efd;
+}
+
+#likert-submit-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.questions-progress {
+  font-size: 0.875rem;
+  color: #6c757d;
+  margin-bottom: 1rem;
+}

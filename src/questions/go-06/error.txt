@@ -1,0 +1,3 @@
+# command-line-arguments
+./main.go:6:39: syntax error: unexpected ) at end of statement
+

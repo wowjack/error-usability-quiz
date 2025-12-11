@@ -1,0 +1,33 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:6:13:[m [01;31merror: [mfound ‘[01m:[m’ in nested-name-specifier, expected ‘[01m::[m’
+    6 |     for ( n [01;31m:[m nums ) {
+      |             [01;31m^[m
+      |             [32m::[m
+[01mmain.cpp:6:11:[m [01;31merror: [m‘[01mn[m’ has not been declared
+    6 |     for ( [01;31mn[m : nums ) {
+      |           [01;31m^[m
+[01mmain.cpp:9:1:[m [01;31merror: [mexpected primary-expression before ‘[01m}[m’ token
+    9 | [01;31m}[m
+      | [01;31m^[m
+[01mmain.cpp:8:6:[m [01;31merror: [mexpected ‘[01m;[m’ before ‘[01m}[m’ token
+    8 |     }
+      |      [01;31m^[m
+      |      [32m;[m
+    9 | [32m}[m
+      | [32m~[m     
+[01mmain.cpp:9:1:[m [01;31merror: [mexpected primary-expression before ‘[01m}[m’ token
+    9 | [01;31m}[m
+      | [01;31m^[m
+[01mmain.cpp:8:6:[m [01;31merror: [mexpected ‘[01m)[m’ before ‘[01m}[m’ token
+    8 |     }
+      |      [01;31m^[m
+      |      [32m)[m
+    9 | [32m}[m
+      | [32m~[m     
+[01mmain.cpp:6:9:[m [01;36mnote: [mto match this ‘[01m([m’
+    6 |     for [01;36m([m n : nums ) {
+      |         [01;36m^[m
+[01mmain.cpp:9:1:[m [01;31merror: [mexpected primary-expression before ‘[01m}[m’ token
+    9 | [01;31m}[m
+      | [01;31m^[m
+

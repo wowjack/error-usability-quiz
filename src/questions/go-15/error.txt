@@ -1,0 +1,3 @@
+# command-line-arguments
+./main.go:7:10: syntax error: cannot use assignment x = 5 as value
+

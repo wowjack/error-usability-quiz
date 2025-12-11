@@ -1,0 +1,22 @@
+[1m[32m   Compiling[0m rust-test v0.1.0 (/home/jack/repos/test/rust-test)
+[0m[1m[38;5;9merror[0m[0m[1m: unexpected parentheses surrounding `for` loop head[0m
+[0m [0m[0m[1m[38;5;12m--> [0m[0msrc/main.rs:4:9[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m4[0m[0m [0m[0m[1m[38;5;12m|[0m[0m [0m[0m    for ( n in nums ) {[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m         [0m[0m[1m[38;5;9m^[0m[0m           [0m[0m[1m[38;5;9m^[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;14mhelp[0m[0m: remove parentheses in `for` loop[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m4[0m[0m [0m[0m[38;5;9m- [0m[0m    for[0m[0m[38;5;9m ( [0m[0mn in nums[0m[0m[38;5;9m ) [0m[0m{[0m
+[0m[1m[38;5;12m4[0m[0m [0m[0m[38;5;10m+ [0m[0m    for[0m[0m[38;5;10m [0m[0mn in nums[0m[0m[38;5;10m [0m[0m{[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+
+[0m[1m[38;5;9merror[E0425][0m[0m[1m: cannot find value `n` in this scope[0m
+[0m [0m[0m[1m[38;5;12m--> [0m[0msrc/main.rs:5:20[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m5[0m[0m [0m[0m[1m[38;5;12m|[0m[0m [0m[0m        println!("{n}");[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m                    [0m[0m[1m[38;5;9m^[0m[0m [0m[0m[1m[38;5;9mnot found in this scope[0m
+
+[0m[1mFor more information about this error, try `rustc --explain E0425`.[0m
+[1m[31merror[0m[1m:[0m could not compile `rust-test` (bin "rust-test") due to 2 previous errors
+

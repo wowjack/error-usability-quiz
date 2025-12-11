@@ -1,0 +1,16 @@
+[1m[32m   Compiling[0m rust-test v0.1.0 (/home/jack/repos/test/rust-test)
+[0m[1m[38;5;9merror[E0423][0m[0m[1m: expected value, found struct `String`[0m
+[0m [0m[0m[1m[38;5;12m--> [0m[0msrc/main.rs:2:15[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m2[0m[0m [0m[0m[1m[38;5;12m|[0m[0m [0m[0m    let msg = String.from("Hello");[0m
+[0m  [0m[0m[1m[38;5;12m|[0m[0m               [0m[0m[1m[38;5;9m^^^^^^[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;14mhelp[0m[0m: use the path separator to refer to an item[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+[0m[1m[38;5;12m2[0m[0m [0m[0m[38;5;9m- [0m[0m    let msg = String[0m[0m[38;5;9m.[0m[0mfrom("Hello");[0m
+[0m[1m[38;5;12m2[0m[0m [0m[0m[38;5;10m+ [0m[0m    let msg = String[0m[0m[38;5;10m::[0m[0mfrom("Hello");[0m
+[0m  [0m[0m[1m[38;5;12m|[0m
+
+[0m[1mFor more information about this error, try `rustc --explain E0423`.[0m
+[1m[31merror[0m[1m:[0m could not compile `rust-test` (bin "rust-test") due to 1 previous error
+

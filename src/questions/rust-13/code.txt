@@ -1,0 +1,12 @@
+fn main() {
+    let x = 5;
+    let y = 10;
+
+    if x > y {
+        println!("x > y");
+    } elif y > x {
+        println!("y > x");
+    } else {
+        println!("x == y");
+    }
+}

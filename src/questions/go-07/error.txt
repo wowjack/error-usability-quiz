@@ -1,0 +1,4 @@
+# command-line-arguments
+./main.go:6:21: syntax error: unexpected {, expected type
+./main.go:7:5: syntax error: non-declaration statement outside function body
+

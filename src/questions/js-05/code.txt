@@ -1,0 +1,5 @@
+function math(a, b) {
+    return (15 + (a * b)) * (a - b));
+}
+
+console.log(math(5, 3));

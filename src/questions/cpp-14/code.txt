@@ -1,0 +1,6 @@
+#include <iostream>
+
+int main() {
+    int result = ((5 + 2) * 20) / 3);
+    std::cout << result << std::endl;
+}

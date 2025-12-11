@@ -1,0 +1,6 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:5:16:[m [01;31merror: [mexpected ‘[01m)[m’ before ‘[01mmsg[m’
+    5 |     printf[34m([m"%s"[01;31m [m[32mmsg[m);
+      |           [34m~[m    [01;31m^[m[32m~~~[m
+      |                [32m)[m
+

@@ -1,0 +1,7 @@
+def check_age(age)
+    if age >= 18
+        return "Adult"
+    else:
+        return "Minor"
+
+print(check_age(17))

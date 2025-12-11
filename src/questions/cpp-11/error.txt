@@ -1,0 +1,11 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:4:5:[m [01;31merror: [monly constructors take member initializers
+    4 |     [01;31mstd[m::cout << "hello" << std::endl;
+      |     [01;31m^~~[m
+[01mmain.cpp:4:15:[m [01;31merror: [mexpected class-name before ‘[01m<<[m’ token
+    4 |     std::cout [01;31m<<[m "hello" << std::endl;
+      |               [01;31m^~[m
+[01mmain.cpp:4:15:[m [01;31merror: [mexpected ‘[01m{[m’ before ‘[01m<<[m’ token
+[01mmain.cpp:[m At global scope:
+[01mmain.cpp:4:15:[m [01;31merror: [mexpected unqualified-id before ‘[01m<<[m’ token
+

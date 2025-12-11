@@ -1,0 +1,9 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:7:14:[m [01;31merror: [mexpected ‘[01m)[m’ before ‘[01m{[m’ token
+    7 |     if [34m([mx = y[01;31m [m[32m{[m
+      |        [34m~[m     [01;31m^[m[32m~[m
+      |              [32m)[m
+[01mmain.cpp:10:1:[m [01;31merror: [mexpected primary-expression before ‘[01m}[m’ token
+   10 | [01;31m}[m
+      | [01;31m^[m
+

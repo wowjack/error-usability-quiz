@@ -1,0 +1,7 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:4:17:[m [01;31merror: [minvalid conversion from ‘[01m[01;32mconst char*[m[m’ to ‘[01m[01;34mint[m[m’ [[01;31m]8;;https://gcc.gnu.org/onlinedocs/gcc-15.2.0/gcc/Warning-Options.html#index-fpermissive-fpermissive]8;;[m]
+    4 |     int value = [01;32m"[m[01;32mh[m[01;32me[m[01;32ml[m[01;32ml[m[01;32mo[m[01;32m"[m;
+      |                 [01;32m^[m[01;32m~[m[01;32m~[m[01;32m~[m[01;32m~[m[01;32m~[m[01;32m~[m
+      |                 [01;32m|[m
+      |                 [01;32mconst char*[m
+

@@ -1,0 +1,7 @@
+{
+  "id": "rust-03",
+  "language": "rust",
+  "title": "Missing semicolon",
+  "difficulty": "medium",
+  "description": "Missing semicolon on line 2"
+}

@@ -1,0 +1,11 @@
+[01mmain.cpp:[m In function ‘[01mint[01;32m main[m()[m’:
+[01mmain.cpp:4:9:[m [01;31merror: [mexpected ‘[01m([m’ before ‘[01mi[m’
+    4 |     for [01;31mi[m = 0; i < 10; i++ {
+      |         [01;31m^[m
+      |         [32m([m
+[01mmain.cpp:4:9:[m [01;31merror: [m‘[01mi[m’ was not declared in this scope
+[01mmain.cpp:4:27:[m [01;31merror: [mexpected ‘[01m)[m’ before ‘[01m{[m’ token
+    4 |     for [34mi[m = 0; i < 10; i++[01;31m [m[32m{[m
+      |         [34m~[m                 [01;31m^[m[32m~[m
+      |                           [32m)[m
+

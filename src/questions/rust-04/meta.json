@@ -1,0 +1,7 @@
+{
+  "id": "rust-04",
+  "language": "rust",
+  "title": "Missing closing bracket",
+  "difficulty": "medium",
+  "description": "add function missing closing bracket"
+}
